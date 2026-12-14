@@ -1,0 +1,16 @@
+# Política de publicación: solo se versiona lo que aparece en el árbol del README.
+# Cualquier carpeta o archivo nuevo (entregables académicos, evidencias, documentos
+# de trabajo, imágenes del laboratorio, scripts de compilación, etc.) queda fuera.
+/*
+!/.gitignore
+!/README.md
+!/BRIEFING_ALUMNOS.md
+!/LICENSE
+!/capturas/
+!/scripts/
+
+# En scripts/ solo se publican el script de capturas y sus comandos de ejemplo.
+/scripts/*
+!/scripts/LICENSE
+!/scripts/terminal-shot-zsh.ps1
+!/scripts/capturas/
