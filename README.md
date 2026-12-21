@@ -559,4 +559,3 @@ Formato BibTeX:
   note         = {Rutas Cometa, Trueno, Bailar{\'i}n y Rodolfo; contenido CC BY-NC-SA 4.0 y scripts MIT}
 }
 ```
-
